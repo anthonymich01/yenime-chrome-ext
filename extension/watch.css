@@ -1,0 +1,28 @@
+html.yenime-auto-screen:fullscreen {
+  background: black !important;
+  overflow: hidden !important;
+}
+
+html.yenime-auto-screen:fullscreen body {
+  visibility: hidden !important;
+}
+
+html.yenime-auto-screen:fullscreen :is(.watch-page-new, .watch-player-slot, .watch-iframe-container, .watch-player-clip) {
+  animation: none !important;
+  transform: none !important;
+  overflow: visible !important;
+  clip-path: none !important;
+}
+
+html.yenime-auto-screen:fullscreen iframe.watch-iframe {
+  visibility: visible !important;
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  z-index: 2147483647 !important;
+}

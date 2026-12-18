@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Yenime Auto Next",
+  "version": "1.1.0",
+  "description": "Play the next Yenime episode automatically and keep the player in fullscreen.",
+  "content_scripts": [
+    {
+      "matches": ["https://yenime.net/*"],
+      "js": ["watch.js"],
+      "css": ["watch.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://player.yenime.net/*"],
+      "all_frames": true,
+      "js": ["player.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
+
